@@ -1,0 +1,20 @@
+[project]
+name = "goit-algo-hw-06"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yaroslav Zahoruiko", email = "yaroslav.zahoruiko@cd.p2h.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "networkx>=3.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.scripts]
+goit-algo-hw-06 = "goit_algo_hw_06:main"
+
+[build-system]
+requires = ["uv_build>=0.9.4,<0.10.0"]
+build-backend = "uv_build"
